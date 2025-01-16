@@ -4,6 +4,14 @@
 - val set < 0.5 
 
 ***
+![image](https://github.com/user-attachments/assets/4b16f360-a64e-4ad8-8c49-6989bdf22824)
+![image](https://github.com/user-attachments/assets/d500bc26-8965-4da0-8fae-6bd517c2603f)
+![image](https://github.com/user-attachments/assets/9d6c7014-b853-4750-ba33-2342ce7a1f90)
+![image](https://github.com/user-attachments/assets/d0cf8147-3360-4658-9452-fbfd65043421)
+![image](https://github.com/user-attachments/assets/56adaf5b-6835-4234-a318-141fc913634c)
+
+***
+
 
 learning_rates = [5e-5, 3e-5] <br/>
 batch_sizes = [4] <br/>
